@@ -1,0 +1,9 @@
+# build output (build.py)
+proxy/build/
+proxy/testrun/
+
+# staged install files; reproduced by build.py, not tracked because the
+# original is a copy of a Windows system DLL
+dist/
+
+__pycache__/
